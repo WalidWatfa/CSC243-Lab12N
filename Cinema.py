@@ -48,7 +48,7 @@ def reserve(hall, guest, n):
 
 
 def main():
-    # 1.a
+
     hall = Hall("A", 40)
     print(hall)
     hall.set_seats(-5)
@@ -58,7 +58,7 @@ def main():
     hall.set_seats(0)
     print(hall)
 
-    # 1.b
+
     maya = Guest("Maya", 8)
     print(maya)
     maya.add_tickets(-2)
@@ -66,7 +66,7 @@ def main():
     maya.add_tickets(3)
     print(maya)
 
-    # 1.c
+
     print(hall.has_seats())
     reserve(hall, maya, 5)
     print(maya.get_tickets())
