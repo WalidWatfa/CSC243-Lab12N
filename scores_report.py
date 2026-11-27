@@ -1,7 +1,7 @@
 def main():
-    records = []  # each record is [name, score]
+    records = [] 
 
-    # 2.a Reading records
+
     try:
         with open("scores.txt") as file:
             for line in file:
@@ -25,7 +25,7 @@ def main():
 
     print(len(records))
 
-    # 2.b Updating the scoreboard
+
     kept = []
     for record in records:
         if record[0] == "Maya":
